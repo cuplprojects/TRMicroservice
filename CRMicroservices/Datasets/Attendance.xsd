@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Attendance" targetNamespace="http://tempuri.org/Attendance.xsd" xmlns:mstns="http://tempuri.org/Attendance.xsd" xmlns="http://tempuri.org/Attendance.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Attendance" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="Attendance" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Attendance">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Attendance" msprop:Generator_RowEvHandlerName="AttendanceRowChangeEventHandler" msprop:Generator_RowDeletedName="AttendanceRowDeleted" msprop:Generator_RowDeletingName="AttendanceRowDeleting" msprop:Generator_RowEvArgName="AttendanceRowChangeEvent" msprop:Generator_TablePropName="_Attendance" msprop:Generator_RowChangedName="AttendanceRowChanged" msprop:Generator_UserTableName="Attendance" msprop:Generator_RowChangingName="AttendanceRowChanging" msprop:Generator_RowClassName="AttendanceRow" msprop:Generator_TableClassName="AttendanceDataTable" msprop:Generator_TableVarName="tableAttendance">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CITY_CODE" msprop:Generator_ColumnPropNameInTable="CITY_CODEColumn" msprop:Generator_ColumnPropNameInRow="CITY_CODE" msprop:Generator_UserColumnName="CITY_CODE" msprop:Generator_ColumnVarNameInTable="columnCITY_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="CITY_NAME" msprop:Generator_ColumnPropNameInTable="CITY_NAMEColumn" msprop:Generator_ColumnPropNameInRow="CITY_NAME" msprop:Generator_UserColumnName="CITY_NAME" msprop:Generator_ColumnVarNameInTable="columnCITY_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="CENTRE_CODE" msprop:Generator_ColumnPropNameInTable="CENTRE_CODEColumn" msprop:Generator_ColumnPropNameInRow="CENTRE_CODE" msprop:Generator_UserColumnName="CENTRE_CODE" msprop:Generator_ColumnVarNameInTable="columnCENTRE_CODE" type="xs:string" minOccurs="0" />
+              <xs:element name="CENTRE_NAME" msprop:Generator_ColumnPropNameInTable="CENTRE_NAMEColumn" msprop:Generator_ColumnPropNameInRow="CENTRE_NAME" msprop:Generator_UserColumnName="CENTRE_NAME" msprop:Generator_ColumnVarNameInTable="columnCENTRE_NAME" type="xs:string" minOccurs="0" />
+              <xs:element name="EXAMTIME" msprop:Generator_ColumnPropNameInTable="EXAMTIMEColumn" msprop:Generator_ColumnPropNameInRow="EXAMTIME" msprop:Generator_UserColumnName="EXAMTIME" msprop:Generator_ColumnVarNameInTable="columnEXAMTIME" type="xs:string" minOccurs="0" />
+              <xs:element name="EXAMDATE" msprop:Generator_ColumnPropNameInTable="EXAMDATEColumn" msprop:Generator_ColumnPropNameInRow="EXAMDATE" msprop:Generator_UserColumnName="EXAMDATE" msprop:Generator_ColumnVarNameInTable="columnEXAMDATE" type="xs:string" minOccurs="0" />
+              <xs:element name="PageNumber" msprop:Generator_ColumnPropNameInTable="PageNumberColumn" msprop:Generator_ColumnPropNameInRow="PageNumber" msprop:Generator_UserColumnName="PageNumber" msprop:Generator_ColumnVarNameInTable="columnPageNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="ROLLNO" msprop:Generator_ColumnPropNameInTable="ROLLNOColumn" msprop:Generator_ColumnPropNameInRow="ROLLNO" msprop:Generator_UserColumnName="ROLLNO" msprop:Generator_ColumnVarNameInTable="columnROLLNO" type="xs:string" minOccurs="0" />
+              <xs:element name="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_UserColumnName="Name" msprop:Generator_ColumnVarNameInTable="columnName" type="xs:string" minOccurs="0" />
+              <xs:element name="FName" msprop:Generator_ColumnPropNameInTable="FNameColumn" msprop:Generator_ColumnPropNameInRow="FName" msprop:Generator_UserColumnName="FName" msprop:Generator_ColumnVarNameInTable="columnFName" type="xs:string" minOccurs="0" />
+              <xs:element name="Image" msprop:Generator_ColumnPropNameInTable="ImageColumn" msprop:Generator_ColumnPropNameInRow="Image" msprop:Generator_UserColumnName="Image" msprop:Generator_ColumnVarNameInTable="columnImage" type="xs:string" minOccurs="0" />
+              <xs:element name="Sign" msprop:Generator_ColumnPropNameInTable="SignColumn" msprop:Generator_ColumnPropNameInRow="Sign" msprop:Generator_UserColumnName="Sign" msprop:Generator_ColumnVarNameInTable="columnSign" type="xs:string" minOccurs="0" />
+              <xs:element name="EXAM_CITY" msprop:Generator_ColumnPropNameInTable="EXAM_CITYColumn" msprop:Generator_ColumnPropNameInRow="EXAM_CITY" msprop:Generator_UserColumnName="EXAM_CITY" msprop:Generator_ColumnVarNameInTable="columnEXAM_CITY" type="xs:string" minOccurs="0" />
+              <xs:element name="CENTRE_ID" msprop:Generator_ColumnPropNameInTable="CENTRE_IDColumn" msprop:Generator_ColumnPropNameInRow="CENTRE_ID" msprop:Generator_UserColumnName="CENTRE_ID" msprop:Generator_ColumnVarNameInTable="columnCENTRE_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="ResizedProfilePicture" msprop:Generator_UserColumnName="ResizedProfilePicture" msprop:Generator_ColumnPropNameInTable="ResizedProfilePictureColumn" msprop:Generator_ColumnPropNameInRow="ResizedProfilePicture" msprop:Generator_ColumnVarNameInTable="columnResizedProfilePicture" type="xs:string" minOccurs="0" />
+              <xs:element name="ResizedSign" msprop:Generator_UserColumnName="ResizedSign" msprop:Generator_ColumnPropNameInTable="ResizedSignColumn" msprop:Generator_ColumnPropNameInRow="ResizedSign" msprop:Generator_ColumnVarNameInTable="columnResizedSign" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

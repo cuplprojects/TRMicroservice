@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSet1" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="CertificateData" msprop:Generator_RowClassName="CertificateDataRow" msprop:Generator_RowEvHandlerName="CertificateDataRowChangeEventHandler" msprop:Generator_RowDeletedName="CertificateDataRowDeleted" msprop:Generator_RowDeletingName="CertificateDataRowDeleting" msprop:Generator_RowEvArgName="CertificateDataRowChangeEvent" msprop:Generator_TablePropName="CertificateData" msprop:Generator_RowChangedName="CertificateDataRowChanged" msprop:Generator_UserTableName="CertificateData" msprop:Generator_RowChangingName="CertificateDataRowChanging" msprop:Generator_TableClassName="CertificateDataDataTable" msprop:Generator_TableVarName="tableCertificateData">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="RollNumber" msprop:Generator_UserColumnName="RollNumber" msprop:Generator_ColumnPropNameInTable="RollNumberColumn" msprop:Generator_ColumnPropNameInRow="RollNumber" msprop:Generator_ColumnVarNameInTable="columnRollNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="Group" msprop:Generator_UserColumnName="Group" msprop:Generator_ColumnPropNameInTable="GroupColumn" msprop:Generator_ColumnPropNameInRow="Group" msprop:Generator_ColumnVarNameInTable="columnGroup" type="xs:string" minOccurs="0" />
+              <xs:element name="CandidateName" msprop:Generator_UserColumnName="CandidateName" msprop:Generator_ColumnPropNameInTable="CandidateNameColumn" msprop:Generator_ColumnPropNameInRow="CandidateName" msprop:Generator_ColumnVarNameInTable="columnCandidateName" type="xs:string" minOccurs="0" />
+              <xs:element name="MotherName" msprop:Generator_UserColumnName="MotherName" msprop:Generator_ColumnPropNameInTable="MotherNameColumn" msprop:Generator_ColumnPropNameInRow="MotherName" msprop:Generator_ColumnVarNameInTable="columnMotherName" type="xs:string" minOccurs="0" />
+              <xs:element name="FatherName" msprop:Generator_UserColumnName="FatherName" msprop:Generator_ColumnPropNameInTable="FatherNameColumn" msprop:Generator_ColumnPropNameInRow="FatherName" msprop:Generator_ColumnVarNameInTable="columnFatherName" type="xs:string" minOccurs="0" />
+              <xs:element name="Dist_Code" msprop:Generator_UserColumnName="Dist_Code" msprop:Generator_ColumnPropNameInTable="Dist_CodeColumn" msprop:Generator_ColumnPropNameInRow="Dist_Code" msprop:Generator_ColumnVarNameInTable="columnDist_Code" type="xs:string" minOccurs="0" />
+              <xs:element name="InstituteName" msprop:Generator_UserColumnName="InstituteName" msprop:Generator_ColumnPropNameInTable="InstituteNameColumn" msprop:Generator_ColumnPropNameInRow="InstituteName" msprop:Generator_ColumnVarNameInTable="columnInstituteName" type="xs:string" minOccurs="0" />
+              <xs:element name="Rank" msprop:Generator_UserColumnName="Rank" msprop:Generator_ColumnPropNameInTable="RankColumn" msprop:Generator_ColumnPropNameInRow="Rank" msprop:Generator_ColumnVarNameInTable="columnRank" type="xs:string" minOccurs="0" />
+              <xs:element name="AwardSheetNumber" msprop:Generator_UserColumnName="AwardSheetNumber" msprop:Generator_ColumnPropNameInTable="AwardSheetNumberColumn" msprop:Generator_ColumnPropNameInRow="AwardSheetNumber" msprop:Generator_ColumnVarNameInTable="columnAwardSheetNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="Final_Remarks" msprop:Generator_UserColumnName="Final_Remarks" msprop:Generator_ColumnPropNameInTable="Final_RemarksColumn" msprop:Generator_ColumnPropNameInRow="Final_Remarks" msprop:Generator_ColumnVarNameInTable="columnFinal_Remarks" type="xs:string" minOccurs="0" />
+              <xs:element name="District" msprop:Generator_UserColumnName="District" msprop:Generator_ColumnPropNameInTable="DistrictColumn" msprop:Generator_ColumnPropNameInRow="District" msprop:Generator_ColumnVarNameInTable="columnDistrict" type="xs:string" minOccurs="0" />
+              <xs:element name="ProfilePicture" msprop:Generator_UserColumnName="ProfilePicture" msprop:Generator_ColumnPropNameInTable="ProfilePictureColumn" msprop:Generator_ColumnPropNameInRow="ProfilePicture" msprop:Generator_ColumnVarNameInTable="columnProfilePicture" type="xs:string" minOccurs="0" />
+              <xs:element name="ResizedProfilePicture" msprop:Generator_ColumnPropNameInRow="ResizedProfilePicture" msprop:Generator_ColumnPropNameInTable="ResizedProfilePictureColumn" msprop:Generator_ColumnVarNameInTable="columnResizedProfilePicture" msprop:Generator_UserColumnName="ResizedProfilePicture" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
